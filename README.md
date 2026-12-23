@@ -12,11 +12,6 @@ A simple Python script that demonstrates **word tokenization** and **Part-of-Spe
 
 - Python 3.7+
 - NLTK library
-## Installation
-
-1. Install NLTK:
-```bash
-pip install nltk
 
 
 # NLTK Word Tokenization Example
@@ -32,9 +27,6 @@ This script takes a sample sentence and splits it into individual word tokens us
 - Python 3.x
 - NLTK library
 
-Install NLTK using:
-```bash
-pip install nltk
 Setup
 
 Before running the script for the first time, you need to download the required NLTK data (tokenizer models):
@@ -44,3 +36,8 @@ import nltk
 nltk.download('punkt')
 # For newer versions of NLTK you may also need:
 # nltk.download('punkt_tab')
+
+
+
+
+
